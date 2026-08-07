@@ -5,4 +5,8 @@ this is modified after merging
 this is file 2
 this is modified in third branch
 
+<<<<<<< HEAD
 this is being modified in master branch
+=======
+this is modified in fourth
+>>>>>>> fourth
