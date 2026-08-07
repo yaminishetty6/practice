@@ -1,2 +1,8 @@
+<<<<<<< HEAD
 this is second file
 this is modified after merging
+=======
+this is file 2
+this is modified in third branch
+
+>>>>>>> third
