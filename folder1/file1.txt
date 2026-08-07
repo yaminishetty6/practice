@@ -1,7 +1,5 @@
-<<<<<<< HEAD
 this is the 1st file
 modifying this after merging
-=======
 this is file 1
 modified in third branch
->>>>>>> third
+modified in fourth branch
