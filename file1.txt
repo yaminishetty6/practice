@@ -1,1 +1,2 @@
 this is changes made by dev1 in local repo
+the repo is edited for executing fetch command by developer1
