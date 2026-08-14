@@ -1,2 +1,3 @@
 this is changes made by dev1 in local repo
 the repo is edited for executing fetch command by developer1
+the repo is edited as the fetch command got executed successfully in local repo ,the changes are also reflecting in local repo with commit id
